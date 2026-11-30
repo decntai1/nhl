@@ -2678,3 +2678,20 @@ game_id,season,game_type,game_date,goal_no,period,period_type,time_in_period,gam
 2026020427,20262027,2,2026-11-28,3,3,REG,10:45,3045,EDM,False,8478402,Connor McDavid,8480803,Evan Bouchard,8475218,Mattias Ekholm,ev,none,False,backhand,2,1,16
 2026020427,20262027,2,2026-11-28,4,3,REG,19:50,3590,EDM,False,8480803,Evan Bouchard,8477934,Leon Draisaitl,,,ev,none,False,wrist,2,2,13
 2026020427,20262027,2,2026-11-28,5,OT,OT,00:20,3620,EDM,False,8477934,Leon Draisaitl,8480803,Evan Bouchard,8478402,Connor McDavid,ev,none,False,wrist,2,3,25
+2026020428,20262027,2,2026-11-29,1,1,REG,04:02,242,CHI,True,8476882,Teuvo Teravainen,8485391,Anton Frondell,,,ev,none,False,backhand,1,0,3
+2026020428,20262027,2,2026-11-29,2,1,REG,10:13,613,CHI,True,8476882,Teuvo Teravainen,8483506,Sam Rinzel,8483493,Frank Nazar,pp,none,False,slap,2,0,4
+2026020428,20262027,2,2026-11-29,3,1,REG,16:33,993,MIN,False,8477446,Michael McCarron,8476399,Blake Coleman,,,ev,none,False,wrist,2,1,5
+2026020428,20262027,2,2026-11-29,4,2,REG,13:07,1987,MIN,False,8476463,Jonas Brodin,8477451,Ryan Hartman,8485702,Maxim Shabanov,ev,none,False,wrist,2,2,1
+2026020428,20262027,2,2026-11-29,5,3,REG,16:23,3383,CHI,True,8482176,Wyatt Kaiser,8476882,Teuvo Teravainen,8478233,Andrew Mangiapane,ev,none,False,wrist,3,2,3
+2026020429,20262027,2,2026-11-29,1,1,REG,02:47,167,BOS,True,8478401,Pavel Zacha,8479987,Morgan Geekie,8482511,Mason Lohrei,pp,none,False,snap,1,0,7
+2026020429,20262027,2,2026-11-29,2,1,REG,08:10,490,BOS,True,8482175,JJ Peterka,8478401,Pavel Zacha,8477507,Nikita Zadorov,ev,none,False,wrist,2,0,7
+2026020429,20262027,2,2026-11-29,3,2,REG,05:15,1515,VAN,False,8484798,Zeev Buium,8474568,Luke Schenn,8482079,Marco Rossi,ev,none,False,wrist,2,1,3
+2026020429,20262027,2,2026-11-29,4,2,REG,06:12,1572,VAN,False,8482079,Marco Rossi,8478444,Brock Boeser,8484798,Zeev Buium,ev,none,False,tip-in,2,2,6
+2026020429,20262027,2,2026-11-29,5,3,REG,10:03,3003,BOS,True,8485395,James Hagens,8479661,Tanner Jeannot,,,ev,none,False,tip-in,3,2,7
+2026020429,20262027,2,2026-11-29,6,3,REG,17:41,3461,VAN,False,8483499,Liam Ohgren,8478498,Jake DeBrusk,8479425,Filip Hronek,pp,none,False,wrist,3,3,7
+2026020429,20262027,2,2026-11-29,7,OT,OT,02:47,3767,BOS,True,8479987,Morgan Geekie,8482175,JJ Peterka,8479325,Charlie McAvoy,pp,none,False,snap,4,3,7
+2026020430,20262027,2,2026-11-30,1,1,REG,06:17,377,NSH,True,8474564,Steven Stamkos,8475158,Ryan O'Reilly,8482145,Mavrik Bourque,ev,none,False,backhand,1,0,14
+2026020430,20262027,2,2026-11-30,2,2,REG,08:10,1690,NSH,True,8476869,Brady Skjei,8474564,Steven Stamkos,8482145,Mavrik Bourque,ev,none,False,wrist,2,0,1
+2026020430,20262027,2,2026-11-30,3,2,REG,14:41,2081,OTT,False,8481577,Philip Tomasino,8482245,Artem Zub,8481596,Shane Pinto,ev,none,False,deflected,2,1,4
+2026020430,20262027,2,2026-11-30,4,2,REG,15:34,2134,OTT,False,8482116,Tim Stützle,8481528,Dylan Cozens,8480188,Fabian Zetterlund,ev,none,False,wrist,2,2,16
+2026020430,20262027,2,2026-11-30,5,3,REG,18:37,3517,OTT,False,8484321,Nikolas Matinpalo,8482095,Tyler Kleven,8481596,Shane Pinto,ev,none,False,tip-in,2,3,1
