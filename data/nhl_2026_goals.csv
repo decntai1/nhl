@@ -2776,3 +2776,21 @@ game_id,season,game_type,game_date,goal_no,period,period_type,time_in_period,gam
 2026020444,20262027,2,2026-12-01,4,3,REG,01:30,2490,LAK,True,8482124,Quinton Byfield,8482730,Brandt Clarke,8482155,Alex Laferriere,pp,none,False,bat,3,1,7
 2026020444,20262027,2,2026-12-01,5,3,REG,07:09,2829,VGK,False,8478109,Victor Olofsson,8476881,Tomas Hertl,8478483,Mitch Marner,pp,none,False,wrist,3,2,10
 2026020444,20262027,2,2026-12-01,6,3,REG,10:00,3000,VGK,False,8476448,William Karlsson,8479639,Dylan Coghlan,8478397,Rasmus Andersson,ev,none,False,wrist,3,3,11
+2026020445,20262027,2,2026-12-02,1,2,REG,15:15,2115,TBL,False,8482518,Lucas Mercuri,8477149,Scott Sabourin,8477404,Jake Guentzel,ev,none,False,snap,0,1,1
+2026020445,20262027,2,2026-12-02,2,3,REG,01:34,2494,MTL,True,8483515,Juraj Slafkovský,8483457,Lane Hutson,8484220,David Reinbacher,ev,none,False,snap,1,1,4
+2026020445,20262027,2,2026-12-02,3,3,REG,09:52,2992,TBL,False,8484770,Sam O'Reilly,8474590,John Carlson,8478010,Brayden Point,ev,none,False,snap,1,2,3
+2026020446,20262027,2,2026-12-02,1,1,REG,13:36,816,STL,True,8476892,Colton Parayko,8477402,Pavel Buchnevich,8483463,Aleksanteri Kaskimaki,ev,none,False,slap,1,0,1
+2026020446,20262027,2,2026-12-02,2,1,REG,18:20,1100,PIT,False,8481056,Spencer Stastney,8471675,Sidney Crosby,8476483,Rickard Rakell,ev,none,False,wrist,1,1,1
+2026020446,20262027,2,2026-12-02,3,2,REG,01:22,1282,PIT,False,8471215,Evgeni Malkin,8481527,Kaedan Korczak,8485414,Ben Kindel,ev,none,False,slap,1,2,10
+2026020446,20262027,2,2026-12-02,4,2,REG,04:47,1487,STL,True,8482089,Jake Neighbours,8481598,Philip Broberg,8483516,Jimmy Snuggerud,pp,none,False,tip-in,2,2,6
+2026020446,20262027,2,2026-12-02,5,3,REG,17:26,3446,PIT,False,8485414,Ben Kindel,8471215,Evgeni Malkin,8474578,Erik Karlsson,ev,none,False,wrist,2,3,6
+2026020447,20262027,2,2026-12-02,1,1,REG,04:05,245,WPG,False,8476392,Adam Lowry,8480145,Neal Pionk,8486025,Viggo Björck,ev,none,False,wrist,0,1,4
+2026020447,20262027,2,2026-12-02,2,1,REG,09:49,589,UTA,True,8479343,Clayton Keller,,,,,ev,none,False,snap,1,1,7
+2026020447,20262027,2,2026-12-02,3,1,REG,18:55,1135,UTA,True,8476389,Vincent Trocheck,8480855,Jack McBain,,,sh,none,False,wrist,2,1,8
+2026020447,20262027,2,2026-12-02,4,2,REG,03:52,1432,WPG,False,8476392,Adam Lowry,8480113,Alex Iafallo,,,ev,none,False,snap,2,2,5
+2026020447,20262027,2,2026-12-02,5,2,REG,04:16,1456,WPG,False,8480289,Morgan Barron,8482110,Dawson Mercer,8480049,Dylan Samberg,ev,none,False,tip-in,2,3,7
+2026020447,20262027,2,2026-12-02,6,2,REG,15:29,2129,UTA,True,8475314,Anders Lee,8485010,Gregor Biber,8476389,Vincent Trocheck,ev,none,False,wrist,3,3,6
+2026020447,20262027,2,2026-12-02,7,2,REG,16:57,2217,UTA,True,8479343,Clayton Keller,8478831,Kevin Stenlund,8480855,Jack McBain,ev,none,False,slap,4,3,8
+2026020447,20262027,2,2026-12-02,8,3,REG,04:37,2677,WPG,False,8480049,Dylan Samberg,8484242,Brayden Yager,,,pp,none,False,snap,4,4,4
+2026020447,20262027,2,2026-12-02,9,3,REG,06:22,2782,WPG,False,8480113,Alex Iafallo,8482149,Cole Perfetti,8483510,Elias Salomonsson,ev,none,False,wrist,4,5,5
+2026020447,20262027,2,2026-12-02,10,3,REG,19:11,3551,UTA,True,8476389,Vincent Trocheck,8475314,Anders Lee,8482699,Dylan Guenther,ev,none,False,backhand,5,5,9
