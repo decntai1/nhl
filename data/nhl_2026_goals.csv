@@ -3420,3 +3420,7 @@ game_id,season,game_type,game_date,goal_no,period,period_type,time_in_period,gam
 2026020545,20262027,2,2026-12-15,3,2,REG,16:50,2210,UTA,True,8477951,Nick Schmaltz,8479343,Clayton Keller,8481708,Zac Jones,ev,none,False,slap,2,1,11
 2026020545,20262027,2,2026-12-15,4,3,REG,08:56,2936,NYI,False,8477500,Bo Horvat,8485366,Matthew Schaefer,8478445,Mathew Barzal,ev,none,False,snap,2,2,12
 2026020545,20262027,2,2026-12-15,5,OT,OT,03:05,3785,NYI,False,8477500,Bo Horvat,8485366,Matthew Schaefer,8482476,Emil Heineman,ev,none,False,wrist,2,3,13
+2026020546,20262027,2,2026-12-15,1,1,REG,12:07,727,DAL,True,8478420,Mikko Rantanen,8478449,Roope Hintz,8480027,Jason Robertson,pp,none,False,wrist,1,0,17
+2026020546,20262027,2,2026-12-15,2,2,REG,02:04,1324,WSH,False,8481656,Aliaksei Protas,8478463,Anthony Beauvillier,,,ev,none,False,snap,1,1,4
+2026020546,20262027,2,2026-12-15,3,2,REG,09:40,1780,WSH,False,8471214,Alex Ovechkin,8478440,Dylan Strome,,,ev,none,False,snap,1,2,3
+2026020546,20262027,2,2026-12-15,4,3,REG,08:31,2911,WSH,False,8484873,Cole Hutson,8481656,Aliaksei Protas,8479400,Pierre-Luc Dubois,ev,none,False,snap,1,3,14
