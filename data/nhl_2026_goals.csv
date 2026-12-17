@@ -3424,3 +3424,29 @@ game_id,season,game_type,game_date,goal_no,period,period_type,time_in_period,gam
 2026020546,20262027,2,2026-12-15,2,2,REG,02:04,1324,WSH,False,8481656,Aliaksei Protas,8478463,Anthony Beauvillier,,,ev,none,False,snap,1,1,4
 2026020546,20262027,2,2026-12-15,3,2,REG,09:40,1780,WSH,False,8471214,Alex Ovechkin,8478440,Dylan Strome,,,ev,none,False,snap,1,2,3
 2026020546,20262027,2,2026-12-15,4,3,REG,08:31,2911,WSH,False,8484873,Cole Hutson,8481656,Aliaksei Protas,8479400,Pierre-Luc Dubois,ev,none,False,snap,1,3,14
+2026020547,20262027,2,2026-12-16,1,1,REG,02:22,142,PHI,True,8484387,Matvei Michkov,8480220,Noah Cates,8478047,Michael Bunting,ev,none,False,wrist,1,0,16
+2026020547,20262027,2,2026-12-16,2,1,REG,19:49,1189,PHI,True,8476461,Sean Couturier,8485406,Porter Martone,,,ev,none,False,snap,2,0,3
+2026020547,20262027,2,2026-12-16,3,2,REG,02:19,1339,PHI,True,8484142,Denver Barkey,8481122,Simon Benoit,,,ev,none,False,snap,3,0,6
+2026020547,20262027,2,2026-12-16,4,3,REG,11:23,3083,NYR,False,8482109,Alexis Lafrenière,8479323,Adam Fox,8476468,J.T. Miller,pp,none,False,tip-in,3,1,13
+2026020547,20262027,2,2026-12-16,5,3,REG,13:06,3186,NYR,False,8482109,Alexis Lafrenière,8479323,Adam Fox,8476459,Mika Zibanejad,pp,none,False,tip-in,3,2,14
+2026020547,20262027,2,2026-12-16,6,3,REG,19:43,3583,PHI,True,8477989,Christian Dvorak,8484142,Denver Barkey,,,pp,empty-net,True,wrist,4,2,6
+2026020548,20262027,2,2026-12-16,1,1,REG,10:29,629,NYI,False,8481711,Matias Maccelli,8485366,Matthew Schaefer,8482070,Mitchell Chaffee,ev,none,False,wrist,0,1,4
+2026020548,20262027,2,2026-12-16,2,1,REG,16:19,979,COL,True,8478462,Nicolas Roy,8480039,Martin Necas,8480069,Cale Makar,pp,none,False,tip-in,1,1,5
+2026020548,20262027,2,2026-12-16,3,2,REG,09:14,1754,COL,True,8478462,Nicolas Roy,8476967,Brett Kulak,8486151,Matthew DiMarsico,ev,none,False,tip-in,2,1,6
+2026020548,20262027,2,2026-12-16,4,2,REG,13:47,2027,COL,True,8480448,Parker Kelly,8475768,Jaden Schwartz,8480069,Cale Makar,ev,none,False,backhand,3,1,7
+2026020548,20262027,2,2026-12-16,5,3,REG,02:30,2550,NYI,False,8476419,Jean-Gabriel Pageau,8476292,Ondrej Palat,,,ev,none,False,snap,3,2,3
+2026020548,20262027,2,2026-12-16,6,3,REG,10:01,3001,COL,True,8478462,Nicolas Roy,8480069,Cale Makar,8480039,Martin Necas,pp,none,False,tip-in,4,2,7
+2026020548,20262027,2,2026-12-16,7,3,REG,13:59,3239,NYI,False,8482516,Matthew Kessel,8476292,Ondrej Palat,,,ev,none,False,wrist,4,3,1
+2026020548,20262027,2,2026-12-16,8,3,REG,19:28,3568,COL,True,8477476,Artturi Lehkonen,,,,,ev,empty-net,True,wrist,5,3,21
+2026020549,20262027,2,2026-12-16,1,1,REG,05:43,343,ANA,True,8481754,Nikita Nesterenko,8482118,Sam Colangelo,8478421,A.J. Greer,ev,none,False,wrist,1,0,7
+2026020549,20262027,2,2026-12-16,2,1,REG,09:42,582,VAN,False,8474568,Luke Schenn,8482055,Drew O'Connor,8484406,Ty Mueller,ev,none,False,snap,1,1,2
+2026020549,20262027,2,2026-12-16,3,2,REG,01:41,1301,ANA,True,8484762,Beckett Sennecke,8484153,Leo Carlsson,8481605,Jackson LaCombe,pp,none,False,snap,2,1,18
+2026020549,20262027,2,2026-12-16,4,2,REG,07:22,1642,VAN,False,8475848,Brendan Gallagher,8483499,Liam Ohgren,8483467,Kirill Kudryavtsev,ev,none,False,snap,2,2,1
+2026020549,20262027,2,2026-12-16,5,3,REG,02:54,2574,ANA,True,8483445,Cutter Gauthier,8480068,Ryan Poehling,8484859,Stian Solberg,ev,none,False,wrist,3,2,29
+2026020549,20262027,2,2026-12-16,6,3,REG,18:24,3504,ANA,True,8473986,Alex Killorn,8484762,Beckett Sennecke,,,ev,empty-net,True,wrist,4,2,7
+2026020550,20262027,2,2026-12-16,1,1,REG,02:08,128,VGK,True,8478468,Jeremy Lauzon,8481534,Raphael Lavoie,8483890,Braeden Bowman,ev,none,False,wrist,1,0,3
+2026020550,20262027,2,2026-12-16,2,1,REG,07:13,433,SJS,False,8484227,Will Smith,8484801,Macklin Celebrini,8486103,Ivar Stenberg,ev,none,False,snap,1,1,15
+2026020550,20262027,2,2026-12-16,3,1,REG,10:25,625,VGK,True,8484803,Trevor Connelly,8475913,Mark Stone,8478483,Mitch Marner,pp,none,False,wrist,2,1,11
+2026020550,20262027,2,2026-12-16,4,2,REG,02:56,1376,SJS,False,8480748,Kiefer Sherwood,8480891,Michael Kesselring,8478975,Mason Marchment,ev,none,False,snap,2,2,5
+2026020550,20262027,2,2026-12-16,5,2,REG,10:01,1801,VGK,True,8477447,Shea Theodore,8483890,Braeden Bowman,8477964,Ivan Barbashev,pp,none,False,wrist,3,2,5
+2026020550,20262027,2,2026-12-16,6,3,REG,00:18,2418,SJS,False,8475726,Tyler Toffoli,8486103,Ivar Stenberg,8484152,Luca Cagnoni,pp,none,False,wrist,3,3,10
