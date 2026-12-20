@@ -3534,7 +3534,7 @@ game_id,season,game_type,game_date,goal_no,period,period_type,time_in_period,gam
 2026020564,20262027,2,2026-12-18,5,3,REG,02:56,2576,MIN,True,8478493,Joel Eriksson Ek,8477451,Ryan Hartman,8485702,Maxim Shabanov,pp,none,False,tip-in,3,2,14
 2026020565,20262027,2,2026-12-18,1,2,REG,01:19,1279,COL,True,8478038,Devon Toews,8475754,Brock Nelson,8486171,T.J. Hughes,ev,none,False,snap,1,0,12
 2026020565,20262027,2,2026-12-18,2,2,REG,10:34,1834,CAR,False,8473533,Jordan Staal,8477940,Nikolaj Ehlers,8478970,Jalen Chatfield,ev,none,False,tip-in,1,1,3
-2026020565,20262027,2,2026-12-18,3,2,REG,16:13,2173,COL,True,8486171,T.J. Hughes,8477476,Artturi Lehkonen,8475768,Jaden Schwartz,ev,none,False,cradle,2,1,6
+2026020565,20262027,2,2026-12-18,3,2,REG,16:13,2173,COL,True,8486171,T.J. Hughes,8477476,Artturi Lehkonen,8475768,Jaden Schwartz,ev,none,False,deflected,2,1,6
 2026020565,20262027,2,2026-12-18,4,3,REG,00:52,2452,CAR,False,8480336,Sean Walker,,,,,ev,none,False,snap,2,2,8
 2026020565,20262027,2,2026-12-18,5,3,REG,03:15,2595,CAR,False,8478427,Sebastian Aho,8480830,Andrei Svechnikov,,,ev,none,False,wrist,2,3,19
 2026020565,20262027,2,2026-12-18,6,3,REG,19:43,3583,COL,True,8480069,Cale Makar,8476455,Gabriel Landeskog,,,pp,none,False,snap,3,3,8
@@ -3544,3 +3544,59 @@ game_id,season,game_type,game_date,goal_no,period,period_type,time_in_period,gam
 2026020566,20262027,2,2026-12-18,3,3,REG,10:51,3051,NYI,False,8483441,Quinn Finley,8485366,Matthew Schaefer,8485388,Victor Eklund,pp,none,False,wrist,1,2,1
 2026020566,20262027,2,2026-12-18,4,3,REG,14:19,3259,VGK,True,8478483,Mitch Marner,8484803,Trevor Connelly,8476448,William Karlsson,ev,none,False,wrist,2,2,7
 2026020566,20262027,2,2026-12-18,5,OT,OT,02:41,3761,NYI,False,8478445,Mathew Barzal,,,,,ev,none,False,wrist,2,3,4
+2026020567,20262027,2,2026-12-19,1,1,REG,04:24,264,BOS,False,8482175,JJ Peterka,8479987,Morgan Geekie,8479325,Charlie McAvoy,pp,none,False,snap,0,1,11
+2026020567,20262027,2,2026-12-19,2,1,REG,09:20,560,NJD,True,8481721,Arseny Gritsyuk,,,,,ev,none,False,snap,1,1,15
+2026020567,20262027,2,2026-12-19,3,1,REG,12:35,755,NJD,True,8480002,Nico Hischier,8482684,Luke Hughes,,,pp,none,False,tip-in,2,1,19
+2026020567,20262027,2,2026-12-19,4,2,REG,07:24,1644,NJD,True,8477511,Anthony Mantha,8478414,Timo Meier,8481721,Arseny Gritsyuk,pp,none,False,wrist,3,1,6
+2026020567,20262027,2,2026-12-19,5,2,REG,16:42,2202,NJD,True,8482684,Luke Hughes,8478399,Jonas Siegenthaler,8481721,Arseny Gritsyuk,ev,none,False,wrist,4,1,14
+2026020567,20262027,2,2026-12-19,6,3,REG,16:39,3399,BOS,False,8481219,Jonathan Aspirot,8477956,David Pastrnak,8479999,Casey Mittelstadt,ev,none,False,wrist,4,2,2
+2026020567,20262027,2,2026-12-19,7,3,REG,19:51,3591,NJD,True,8481559,Jack Hughes,8478414,Timo Meier,8477015,Connor Brown,ev,empty-net,True,wrist,5,2,17
+2026020568,20262027,2,2026-12-19,1,1,REG,04:18,258,FLA,True,8479314,Matthew Tkachuk,8477495,Seth Jones,8477935,Sam Bennett,ev,none,False,backhand,1,0,9
+2026020568,20262027,2,2026-12-19,2,1,REG,15:21,921,FLA,True,8477409,Carter Verhaeghe,8479314,Matthew Tkachuk,,,ev,none,False,wrist,2,0,14
+2026020568,20262027,2,2026-12-19,3,1,REG,17:13,1033,FLA,True,8477933,Sam Reinhart,8480801,Brady Tkachuk,8478055,Gustav Forsling,ev,none,False,snap,3,0,16
+2026020568,20262027,2,2026-12-19,4,2,REG,01:59,1319,CGY,False,8484860,Matvei Gridin,8476456,Jonathan Huberdeau,8481028,Martin Pospisil,ev,none,False,snap,3,1,7
+2026020568,20262027,2,2026-12-19,5,2,REG,13:17,1997,FLA,True,8477495,Seth Jones,8477493,Aleksander Barkov,8477933,Sam Reinhart,ev,none,False,snap,4,1,7
+2026020569,20262027,2,2026-12-19,1,1,REG,08:25,505,EDM,True,8478472,Mathieu Joseph,8480029,Alex Formenton,8477450,Jason Dickinson,ev,none,False,wrist,1,0,7
+2026020569,20262027,2,2026-12-19,2,2,REG,17:16,2236,EDM,True,8480803,Evan Bouchard,8478402,Connor McDavid,8477934,Leon Draisaitl,pp,none,False,wrist,2,0,14
+2026020569,20262027,2,2026-12-19,3,3,REG,04:20,2660,UTA,False,8478507,John Marino,,,,,ev,none,False,deflected,2,1,3
+2026020569,20262027,2,2026-12-19,4,3,REG,12:36,3156,UTA,False,8478507,John Marino,8477220,Nate Schmidt,8480855,Jack McBain,ev,none,False,wrist,2,2,4
+2026020569,20262027,2,2026-12-19,5,OT,OT,00:47,3647,EDM,True,8478402,Connor McDavid,8477934,Leon Draisaitl,8477465,Tristan Jarry,ev,none,False,snap,3,2,25
+2026020570,20262027,2,2026-12-19,1,1,REG,14:07,847,TBL,False,8475167,Victor Hedman,8481624,Ilya Mikheyev,8478416,Erik Cernak,ev,none,False,slap,0,1,5
+2026020570,20262027,2,2026-12-19,2,1,REG,18:53,1133,TBL,False,8477404,Jake Guentzel,8476453,Nikita Kucherov,8474590,John Carlson,pp,none,False,tip-in,0,2,18
+2026020570,20262027,2,2026-12-19,3,2,REG,08:10,1690,TOR,True,8478178,Darren Raddysh,8475166,John Tavares,,,ev,none,False,slap,1,2,3
+2026020570,20262027,2,2026-12-19,4,2,REG,18:32,2312,TBL,False,8476453,Nikita Kucherov,8478010,Brayden Point,8474590,John Carlson,pp,none,False,snap,1,3,11
+2026020570,20262027,2,2026-12-19,5,3,REG,17:12,3432,TBL,False,8475167,Victor Hedman,8474151,Ryan McDonagh,8476878,Zemgus Girgensons,ev,none,False,wrist,1,4,6
+2026020570,20262027,2,2026-12-19,6,3,REG,17:57,3477,TBL,False,8476453,Nikita Kucherov,,,,,ev,empty-net,True,wrist,1,5,12
+2026020571,20262027,2,2026-12-19,1,2,REG,02:29,1349,STL,False,8481580,Connor McMichael,8482745,Mason McTavish,8482111,Justin Barron,ev,none,False,snap,0,1,4
+2026020571,20262027,2,2026-12-19,2,2,REG,06:59,1619,WSH,True,8478440,Dylan Strome,8484873,Cole Hutson,8479385,Jordan Kyrou,pp,none,False,backhand,1,1,8
+2026020571,20262027,2,2026-12-19,3,3,REG,00:49,2449,STL,False,8480023,Robert Thomas,8482089,Jake Neighbours,8481598,Philip Broberg,pp,none,False,slap,1,2,7
+2026020571,20262027,2,2026-12-19,4,3,REG,13:08,3188,WSH,True,8484186,Ryan Leonard,8478911,Matt Roy,8484999,Ilya Protas,ev,none,False,backhand,2,2,13
+2026020571,20262027,2,2026-12-19,5,3,REG,16:50,3410,STL,False,8482077,Dylan Holloway,,,,,ev,none,False,tip-in,2,3,12
+2026020571,20262027,2,2026-12-19,6,3,REG,18:24,3504,STL,False,8483463,Aleksanteri Kaskimaki,8480023,Robert Thomas,8484230,Otto Stenberg,ev,empty-net,True,wrist,2,4,3
+2026020571,20262027,2,2026-12-19,7,3,REG,18:58,3538,STL,False,8480281,Alexey Toropchenko,8480459,Pius Suter,,,ev,empty-net,True,snap,2,5,2
+2026020572,20262027,2,2026-12-19,1,1,REG,03:28,208,LAK,False,8482155,Alex Laferriere,8478550,Artemi Panarin,8477960,Adrian Kempe,ev,none,False,snap,0,1,12
+2026020572,20262027,2,2026-12-19,2,1,REG,10:03,603,LAK,False,8482155,Alex Laferriere,8478550,Artemi Panarin,8482730,Brandt Clarke,pp,none,False,snap,0,2,13
+2026020572,20262027,2,2026-12-19,3,1,REG,19:57,1197,CBJ,True,8483485,Denton Mateychuk,,,,,ev,own-goal,False,,1,2,5
+2026020572,20262027,2,2026-12-19,4,2,REG,16:14,2174,LAK,False,8482155,Alex Laferriere,8478550,Artemi Panarin,8476979,Erik Gustafsson,ev,none,False,snap,1,3,14
+2026020572,20262027,2,2026-12-19,5,3,REG,01:46,2506,CBJ,True,8484166,Adam Fantilli,8477497,Sean Monahan,8477501,Valeri Nichushkin,ev,none,False,wrist,2,3,10
+2026020572,20262027,2,2026-12-19,6,3,REG,03:05,2585,LAK,False,8481532,Alex Turcotte,,,,,ev,none,False,backhand,2,4,3
+2026020572,20262027,2,2026-12-19,7,3,REG,03:46,2626,CBJ,True,8476923,Damon Severson,8477501,Valeri Nichushkin,8478460,Zach Werenski,ev,none,False,wrist,3,4,5
+2026020572,20262027,2,2026-12-19,8,3,REG,09:08,2948,CBJ,True,8475745,Charlie Coyle,8477501,Valeri Nichushkin,8478460,Zach Werenski,ev,none,False,tip-in,4,4,10
+2026020572,20262027,2,2026-12-19,9,3,REG,13:01,3181,LAK,False,8479998,Mikey Anderson,8477960,Adrian Kempe,8478550,Artemi Panarin,ev,none,False,wrist,4,5,3
+2026020572,20262027,2,2026-12-19,10,3,REG,15:01,3301,CBJ,True,8482705,Cole Sillinger,8483485,Denton Mateychuk,8477501,Valeri Nichushkin,ev,none,False,tip-in,5,5,7
+2026020573,20262027,2,2026-12-19,1,1,REG,05:24,324,MTL,False,8481540,Cole Caufield,8480018,Nick Suzuki,8483515,Juraj Slafkovský,ev,none,False,wrist,0,1,15
+2026020573,20262027,2,2026-12-19,2,1,REG,13:06,786,MTL,False,8480018,Nick Suzuki,8481540,Cole Caufield,8483457,Lane Hutson,ev,none,False,wrist,0,2,14
+2026020573,20262027,2,2026-12-19,3,2,REG,16:40,2200,MIN,True,8478864,Kirill Kaprizov,8481557,Matt Boldy,8480800,Quinn Hughes,pp,none,False,slap,1,2,22
+2026020573,20262027,2,2026-12-19,4,3,REG,05:11,2711,MIN,True,8481553,Bobby Brink,8476399,Blake Coleman,,,ev,none,False,wrist,2,2,8
+2026020573,20262027,2,2026-12-19,5,3,REG,06:33,2793,MTL,False,8481618,Alex Newhook,8482775,Oliver Kapanen,8478851,Alexandre Carrier,ev,none,False,wrist,2,3,8
+2026020573,20262027,2,2026-12-19,6,3,REG,08:25,2905,MIN,True,8478864,Kirill Kaprizov,8480800,Quinn Hughes,8481557,Matt Boldy,pp,none,False,slap,3,3,23
+2026020573,20262027,2,2026-12-19,7,OT,OT,00:36,3636,MTL,False,8477946,Dylan Larkin,8476875,Mike Matheson,,,ev,none,False,wrist,3,4,7
+2026020574,20262027,2,2026-12-19,1,1,REG,06:04,364,DAL,False,8482740,Wyatt Johnston,8478449,Roope Hintz,,,pp,none,False,snap,0,1,14
+2026020574,20262027,2,2026-12-19,2,1,REG,12:17,737,WPG,True,8480289,Morgan Barron,8479983,Mario Ferraro,8480113,Alex Iafallo,ev,none,False,wrist,1,1,10
+2026020574,20262027,2,2026-12-19,3,2,REG,09:20,1760,WPG,True,8478398,Kyle Connor,8477504,Josh Morrissey,8486025,Viggo Björck,ev,none,False,snap,2,1,26
+2026020574,20262027,2,2026-12-19,4,2,REG,10:11,1811,WPG,True,8480113,Alex Iafallo,8480049,Dylan Samberg,8482110,Dawson Mercer,ev,none,False,wrist,3,1,7
+2026020574,20262027,2,2026-12-19,5,3,REG,06:41,2801,DAL,False,8482740,Wyatt Johnston,8473994,Jamie Benn,8480027,Jason Robertson,pp,none,False,snap,3,2,15
+2026020574,20262027,2,2026-12-19,6,3,REG,18:26,3506,WPG,True,8480014,Gabriel Vilardi,8480049,Dylan Samberg,,,ev,empty-net,True,wrist,4,2,8
+2026020575,20262027,2,2026-12-19,1,1,REG,09:59,599,SJS,False,8486103,Ivar Stenberg,8484227,Will Smith,8484801,Macklin Celebrini,ev,none,False,snap,0,1,15
+2026020575,20262027,2,2026-12-19,2,2,REG,06:01,1561,VAN,True,8475848,Brendan Gallagher,8484901,Jacob Quillan,,,ev,none,False,snap,1,1,2
+2026020575,20262027,2,2026-12-19,3,2,REG,19:03,2343,SJS,False,8483481,Cam Lund,8477498,Darnell Nurse,8480891,Michael Kesselring,ev,none,False,tip-in,1,2,1
