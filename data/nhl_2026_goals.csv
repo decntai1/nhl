@@ -3718,7 +3718,7 @@ game_id,season,game_type,game_date,goal_no,period,period_type,time_in_period,gam
 2026020594,20262027,2,2026-12-22,4,2,REG,08:39,1719,CBJ,True,8478500,Ivan Provorov,8476923,Damon Severson,8478856,Conor Garland,pp,none,False,slap,2,2,3
 2026020594,20262027,2,2026-12-22,5,2,REG,12:52,1972,CBJ,True,8482720,Matthew Knies,8482660,Kent Johnson,8478500,Ivan Provorov,ev,none,False,snap,3,2,11
 2026020594,20262027,2,2026-12-22,6,3,REG,02:20,2540,MTL,False,8482737,Zachary Bolduc,8477946,Dylan Larkin,8483457,Lane Hutson,ev,none,False,snap,3,3,9
-2026020594,20262027,2,2026-12-22,7,OT,OT,02:11,3731,CBJ,True,8475745,Charlie Coyle,,,,,ev,none,False,snap,4,3,11
+2026020594,20262027,2,2026-12-22,7,OT,OT,02:11,3731,CBJ,True,8475745,Charlie Coyle,8478460,Zach Werenski,,,ev,none,False,snap,4,3,11
 2026020595,20262027,2,2026-12-22,1,1,REG,00:35,35,TOR,False,8478458,Jack Roslovic,8479318,Auston Matthews,8476931,Jake McCabe,ev,none,False,snap,0,1,12
 2026020595,20262027,2,2026-12-22,2,1,REG,01:49,109,DET,True,8481523,Kirby Dach,8477456,J.T. Compher,8482171,William Wallinder,ev,none,False,snap,1,1,3
 2026020595,20262027,2,2026-12-22,3,1,REG,13:15,795,DET,True,8481607,Albert Johansson,8481542,Moritz Seider,8479337,Alex DeBrincat,ev,none,False,slap,2,1,1
