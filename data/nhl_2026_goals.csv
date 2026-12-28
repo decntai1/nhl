@@ -3827,3 +3827,40 @@ game_id,season,game_type,game_date,goal_no,period,period_type,time_in_period,gam
 2026020611,20262027,2,2026-12-26,4,2,REG,08:00,1680,SJS,True,8484227,Will Smith,8484152,Luca Cagnoni,8484801,Macklin Celebrini,ev,none,False,wrist,2,2,17
 2026020611,20262027,2,2026-12-26,5,2,REG,10:28,1828,VGK,False,8477447,Shea Theodore,8476881,Tomas Hertl,8483890,Braeden Bowman,ev,none,False,wrist,2,3,6
 2026020611,20262027,2,2026-12-26,6,3,REG,13:07,3187,SJS,True,8475726,Tyler Toffoli,8477498,Darnell Nurse,8477505,Alexander Wennberg,ev,none,False,tip-in,3,3,11
+2026020612,20262027,2,2026-12-27,1,3,REG,06:12,2772,CHI,True,8477479,Tyler Bertuzzi,8484390,Roman Kantserov,8482807,Ethan Del Mastro,ev,none,False,wrist,1,0,9
+2026020612,20262027,2,2026-12-27,2,3,REG,16:45,3405,PHI,False,8484142,Denver Barkey,8482159,Tyson Foerster,8477499,Rasmus Ristolainen,ev,none,False,wrist,1,1,9
+2026020612,20262027,2,2026-12-27,3,3,REG,17:21,3441,CHI,True,8483493,Frank Nazar,8484197,Oliver Moore,8482176,Wyatt Kaiser,ev,none,False,wrist,2,1,14
+2026020612,20262027,2,2026-12-27,4,3,REG,19:12,3552,CHI,True,8483493,Frank Nazar,8484390,Roman Kantserov,8481568,Alex Vlasic,ev,empty-net,True,wrist,3,1,15
+2026020613,20262027,2,2026-12-27,1,1,REG,00:26,26,EDM,False,8481617,Vasily Podkolzin,8478402,Connor McDavid,8477934,Leon Draisaitl,ev,none,False,snap,0,1,18
+2026020613,20262027,2,2026-12-27,2,1,REG,18:01,1081,CBJ,True,8482720,Matthew Knies,8483432,Luca Del Bel Belluz,8475745,Charlie Coyle,pp,none,False,wrist,1,1,12
+2026020613,20262027,2,2026-12-27,3,3,REG,03:17,2597,EDM,False,8481617,Vasily Podkolzin,8478402,Connor McDavid,8477934,Leon Draisaitl,ev,none,False,snap,1,2,19
+2026020613,20262027,2,2026-12-27,4,3,REG,03:51,2631,CBJ,True,8482705,Cole Sillinger,8480806,Isac Lundeström,,,ev,none,False,tip-in,2,2,9
+2026020613,20262027,2,2026-12-27,5,3,REG,11:31,3091,EDM,False,8486161,Owen Michaels,8483512,Matt Savoie,,,ev,none,False,slap,2,3,5
+2026020613,20262027,2,2026-12-27,6,3,REG,19:21,3561,CBJ,True,8482720,Matthew Knies,8478856,Conor Garland,8476923,Damon Severson,ev,none,False,tip-in,3,3,13
+2026020613,20262027,2,2026-12-27,7,OT,OT,01:21,3681,EDM,False,8478402,Connor McDavid,8477934,Leon Draisaitl,8480803,Evan Bouchard,pp,none,False,backhand,3,4,27
+2026020614,20262027,2,2026-12-27,1,1,REG,10:08,608,NYR,False,8482666,Scott Morrow,,,,,ev,none,False,wrist,0,1,2
+2026020614,20262027,2,2026-12-27,2,1,REG,14:57,897,NYR,False,8481604,Pavel Dorofeyev,8481789,Tye Kartye,8476468,J.T. Miller,ev,none,False,wrist,0,2,8
+2026020614,20262027,2,2026-12-27,3,2,REG,04:04,1444,STL,True,8483463,Aleksanteri Kaskimaki,8477402,Pavel Buchnevich,8482077,Dylan Holloway,ev,none,False,wrist,1,2,4
+2026020614,20262027,2,2026-12-27,4,2,REG,10:52,1852,NYR,False,8482109,Alexis Lafrenière,8479323,Adam Fox,8476459,Mika Zibanejad,ev,none,False,wrist,1,3,17
+2026020614,20262027,2,2026-12-27,5,3,REG,08:56,2936,STL,True,8480459,Pius Suter,8480281,Alexey Toropchenko,8482077,Dylan Holloway,ev,none,False,tip-in,2,3,9
+2026020614,20262027,2,2026-12-27,6,3,REG,19:50,3590,NYR,False,8476468,J.T. Miller,8482109,Alexis Lafrenière,8476459,Mika Zibanejad,ev,empty-net,True,wrist,2,4,10
+2026020615,20262027,2,2026-12-27,1,1,REG,05:28,328,DAL,False,8482740,Wyatt Johnston,8479351,Sam Steel,8478476,Kyle Capobianco,ev,none,False,snap,0,1,18
+2026020615,20262027,2,2026-12-27,2,1,REG,07:23,443,MTL,True,8476875,Mike Matheson,8481540,Cole Caufield,8482737,Zachary Bolduc,ev,none,False,slap,1,1,2
+2026020615,20262027,2,2026-12-27,3,2,REG,09:16,1756,DAL,False,8482740,Wyatt Johnston,8479351,Sam Steel,8478476,Kyle Capobianco,ev,none,False,snap,1,2,19
+2026020615,20262027,2,2026-12-27,4,3,REG,06:02,2762,MTL,True,8476981,Josh Anderson,8478851,Alexandre Carrier,8476479,Phillip Danault,ev,none,False,snap,2,2,9
+2026020615,20262027,2,2026-12-27,5,OT,OT,04:51,3891,MTL,True,8482737,Zachary Bolduc,8482775,Oliver Kapanen,8483457,Lane Hutson,ev,none,False,snap,3,2,11
+2026020616,20262027,2,2026-12-27,1,1,REG,03:50,230,BOS,False,8483489,Fraser Minten,8485395,James Hagens,,,ev,none,False,wrist,0,1,13
+2026020616,20262027,2,2026-12-27,2,1,REG,16:14,974,NJD,True,8476462,Dougie Hamilton,8482146,Luke Evangelista,8481721,Arseny Gritsyuk,pp,none,False,slap,1,1,3
+2026020616,20262027,2,2026-12-27,3,2,REG,06:38,1598,BOS,False,8482177,Marat Khusnutdinov,8483505,Matthew Poitras,,,ev,none,False,wrist,1,2,7
+2026020616,20262027,2,2026-12-27,4,2,REG,11:27,1887,BOS,False,8483505,Matthew Poitras,8482177,Marat Khusnutdinov,8482175,JJ Peterka,ev,none,False,wrist,1,3,8
+2026020616,20262027,2,2026-12-27,5,2,REG,19:31,2371,BOS,False,8477956,David Pastrnak,8479325,Charlie McAvoy,8478401,Pavel Zacha,pp,none,False,wrist,1,4,12
+2026020617,20262027,2,2026-12-27,1,1,REG,06:35,395,OTT,False,8477444,Andre Burakovsky,8481596,Shane Pinto,8480208,Drake Batherson,ev,none,False,snap,0,1,3
+2026020617,20262027,2,2026-12-27,2,2,REG,01:25,1285,NYI,True,8483441,Quinn Finley,8482516,Matthew Kessel,8476419,Jean-Gabriel Pageau,ev,none,False,backhand,1,1,4
+2026020617,20262027,2,2026-12-27,3,2,REG,08:57,1737,NYI,True,8481237,Kyle MacLean,8475231,Casey Cizikas,,,ev,none,False,snap,2,1,2
+2026020618,20262027,2,2026-12-27,1,1,REG,02:55,175,ANA,True,8475798,Mikael Granlund,,,,,sh,none,False,snap,1,0,11
+2026020618,20262027,2,2026-12-27,2,2,REG,00:24,1224,COL,False,8477492,Nathan MacKinnon,8480039,Martin Necas,8480069,Cale Makar,ev,none,False,tip-in,1,1,13
+2026020618,20262027,2,2026-12-27,3,2,REG,01:17,1277,ANA,True,8483482,Tristan Luneau,8484153,Leo Carlsson,8483445,Cutter Gauthier,ev,none,False,snap,2,1,6
+2026020618,20262027,2,2026-12-27,4,2,REG,17:33,2253,COL,False,8475754,Brock Nelson,8470613,Brent Burns,,,sh,none,False,backhand,2,2,14
+2026020618,20262027,2,2026-12-27,5,3,REG,01:13,2473,ANA,True,8484153,Leo Carlsson,8481563,Drew Helleson,8483490,Pavel Mintyukov,ev,none,False,snap,3,2,12
+2026020618,20262027,2,2026-12-27,6,3,REG,16:19,3379,ANA,True,8483445,Cutter Gauthier,8484153,Leo Carlsson,8484859,Stian Solberg,ev,none,False,slap,4,2,32
+2026020618,20262027,2,2026-12-27,7,3,REG,19:34,3574,COL,False,8477492,Nathan MacKinnon,8475754,Brock Nelson,8476455,Gabriel Landeskog,ev,none,False,slap,4,3,14
